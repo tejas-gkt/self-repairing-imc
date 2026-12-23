@@ -1,0 +1,4 @@
+scheme,multiplications,wrong,wrong_and_not_flagged,corrections,retries,scrubs,spare_columns,cycles_per_multiplication
+unprotected,240,231,231,0,0,0,0,68.0
+code only,240,180,0,5945,11226,0,0,117.66
+code and self-repair,240,0,0,1243,31,4,4,68.14

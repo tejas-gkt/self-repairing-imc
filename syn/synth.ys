@@ -1,0 +1,5 @@
+# Generic-cell synthesis. The analog macro is outside the top level.
+read_verilog -sv -Irtl rtl/ecc_encoder.sv rtl/ecc_decoder.sv rtl/repair_map.sv rtl/sr_imc_top.sv
+synth -top sr_imc_top
+check -assert
+tee -q -o results/synth_stats.txt stat
